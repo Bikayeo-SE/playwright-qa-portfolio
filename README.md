@@ -1,5 +1,7 @@
 # Playwright QA Portfolio
 
+[![e2e](https://github.com/Bikayeo-SE/playwright-qa-portfolio/actions/workflows/e2e.yml/badge.svg)](https://github.com/Bikayeo-SE/playwright-qa-portfolio/actions/workflows/e2e.yml)
+
 Production-style automated test suites for three kinds of targets: a web shop, a single-page app on desktop **and iPhone**, and a REST API. Written in **Playwright + TypeScript**, run in **GitHub Actions** on every push and nightly.
 
 | Suite | Target (public demo) | What it shows | Tests |
