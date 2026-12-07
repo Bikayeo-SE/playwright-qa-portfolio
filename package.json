@@ -1,0 +1,22 @@
+{
+  "name": "playwright-qa-portfolio",
+  "version": "1.0.0",
+  "description": "End-to-end, mobile and API test suites built with Playwright + TypeScript",
+  "scripts": {
+    "test": "playwright test",
+    "test:shop": "playwright test --project=shop-desktop",
+    "test:mobile": "playwright test --project=todo-iphone",
+    "test:api": "playwright test --project=api",
+    "report": "playwright show-report",
+    "typecheck": "tsc"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.49.1",
+    "@types/node": "^22.20.7",
+    "typescript": "^7.0.2"
+  }
+}
